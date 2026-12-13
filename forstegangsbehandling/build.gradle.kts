@@ -1,10 +1,9 @@
 plugins {
-    id("no.nav.sykepenger.deployable")
+    alias(libs.plugins.sykepenger.deployable)
 }
 
 sykepengerDeployable {
     mainClass = "no.nav.helse.MainKt"
-    imageName = "${rootProject.name}-forstegangsbehandling"
 }
 
 dependencies {

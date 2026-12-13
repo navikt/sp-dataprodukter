@@ -1,6 +1,8 @@
-# helse-dataprodukter
+# sp-dataprodukter
 
 Applikasjoner som produserer dataprodukter i Team SAS.
+
+Imaget fra modulen `forstegangsbehandling` heter `sp-dataprodukter-forstegangsbehandling`, men Nais-applikasjonen heter av historiske grunner `dataprodukt-forstegangsbehandling` og ikke `sp-dataprodukter-forstegangsbehandling`.
 
 ## Apper
 

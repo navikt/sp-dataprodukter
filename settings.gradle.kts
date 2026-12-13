@@ -1,4 +1,4 @@
-rootProject.name = "helse-dataprodukter"
+rootProject.name = "sp-dataprodukter-parent"
 include(
     "forstegangsbehandling",
 )
