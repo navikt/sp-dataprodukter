@@ -9,7 +9,7 @@ hikariCP = "com.zaxxer:HikariCP:7.1.0"
 kotliquery = "com.github.seratch:kotliquery:1.9.1"
 postgresql = "org.postgresql:postgresql:42.7.15"
 
-rapidsAndRivers = "com.github.navikt:rapids-and-rivers:2026111908531795074794"
+rapidsAndRivers = "com.github.navikt:rapids-and-rivers:2026120808331796715208"
 
 tbdLibs-postgresTestdatabaser = { module = "com.github.navikt.tbd-libs:postgres-testdatabaser", version.ref = "tbdLibs" }
 tbdLibs-rapidsAndRiversTest = { module = "com.github.navikt.tbd-libs:rapids-and-rivers-test", version.ref = "tbdLibs" }
